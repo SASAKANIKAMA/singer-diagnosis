@@ -5,7 +5,7 @@
   {"id":"B-15a","page":"/utadama-gp/","type":"no-errors","desc":"index JSエラー・404なし"},
   {"id":"B-15b","page":"/utadama-gp/entry.html","type":"no-errors","desc":"entry JSエラー・404なし"},
   {"id":"B-15c","page":"/utadama-gp/faq.html","type":"no-errors","desc":"faq JSエラー・404なし"},
-  {"id":"B-15d","page":"/utadama-gp/","type":"selector","selector":"head meta[property='og:title']","viewports":["pc"],"desc":"OGPあり","hidden":true},
+  {"id":"B-15d","page":"/utadama-gp/","type":"exists","selector":"head meta[property='og:title']","viewports":["pc"],"desc":"OGPあり"},
   {"id":"B-01a","page":"/utadama-gp/","type":"selector","selector":"header a[href*='entry.html']","viewports":["pc"],"desc":"ヘッダーにエントリーCTA"},
   {"id":"B-01b","page":"/utadama-gp/","type":"selector","selector":"header button[aria-controls]","viewports":["sp"],"desc":"SPハンバーガーボタン"},
   {"id":"B-02a","page":"/utadama-gp/","type":"selector","selector":"footer a[href='https://x.com/utaite_damashii']","desc":"フッターに公式X"},

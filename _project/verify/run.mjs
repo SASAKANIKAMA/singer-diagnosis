@@ -68,6 +68,9 @@ for (const c of checks) {
           const el = page.locator(c.selector).first();
           ok = (await el.count()) > 0 && await el.isVisible(); detail = ok ? '' : `${c.selector} が無い/非表示`; break;
         }
+        case 'exists': {        // 要素が DOM に存在する（head 内 meta など非表示要素用）
+          ok = (await page.locator(c.selector).count()) > 0; detail = ok ? '' : `${c.selector} が無い`; break;
+        }
         case 'css': {           // 要素の computed style
           const v = await page.locator(c.selector).first().evaluate((e, prop) => getComputedStyle(e)[prop], c.property);
           ok = v === c.equals; detail = `${c.property}=${v}（期待 ${c.equals}）`; break;
