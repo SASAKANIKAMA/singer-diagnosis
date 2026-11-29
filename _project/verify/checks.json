@@ -322,5 +322,12 @@
   "type": "not-text",
   "text": "21:00 – 22:30",
   "desc": "D-010"
+ },
+ {
+  "id": "F-10",
+  "page": "/utadama-gp/",
+  "type": "not-text",
+  "text": "近日発表",
+  "desc": "SPEC v0.3 時期の約束をしない"
  }
 ]

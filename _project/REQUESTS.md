@@ -28,15 +28,15 @@
 | B-06 | index: SCHEDULE（4段タイムライン、曜日・時刻つき） | 検証OK | index.html:201-231。曜日を暦計算で照合済（12/26土,1/1金,1/3日,1/9土,1/10日）。_project/evidence/verify-v1/index-pc-sec-schedule.png |
 | B-07 | index: POINT（審査5本柱＋審査の流れ） | 検証OK | index.html:249-297、5柱文言 brief 一致。_project/evidence/verify-v1/index-pc-sec-point.png（合算の確定表現は B-16 F-8 で指揮役判断） |
 | B-08 | index: JUDGES（カード構造＋「近日発表」プレースホルダ、クロスフェード枠） | 検証OK | index.html:310-360 data-tbd=Q-006×4、xfade枠、main.js:18 JUDGES配列→102-119で差替え描画。_project/evidence/verify-v1/index-pc-sec-judges.png |
-| B-09 | index: AWARD（GP/審査員特別賞/オーディエンス賞＋過去の例） | 対応中(SPEC v0.2で仕様変更→再実装・再検証) | SPEC準拠 index.html:376-410。_project/evidence/verify-v1/index-sp-sec-award.png。※第3回「オーディエンス賞」は brief に出典なし→SPEC側の問題として指揮役判断（B-16 F-1） |
+| B-09 | index: AWARD（GP/審査員特別賞/オーディエンス賞＋過去の例） | 実装済(未検証) | verify-v1 差し戻し対応済（実装担当、未検証）。run.mjs 85/85 PASS |
 | B-10 | index: LIVE（配信日時・MC・公式チャンネルボタン） | 検証OK | index.html:419-459。_project/evidence/verify-v1/index-sp-sec-live.png（「ON AIR」表示は B-16 F-5） |
 | B-11 | index: ARCHIVE（第1回・第2回カード＋アーカイブリンク） | 検証OK | index.html:469-508、日付曜日・URL 照合済。_project/evidence/verify-v1/index-sp-sec-archive.png |
-| B-12 | index: SHARE（ハッシュタグマーキー＋X共有） | 対応中(SPEC v0.2で仕様変更→再実装・再検証) | SPEC準拠 index.html:513-534、Web Intent デコード確認（_project/evidence/verify-v1/playwright-log.txt [share]）。#歌魂GP の確定表現は B-16 F-2 |
-| B-13 | entry.html（応募方法・条件・注意・スケジュール表） | 検証NG(差し戻し) | verify-v1: 軽微。内容はSPEC通り。タップ領域不足: パンくず「トップ」37×17px、entry.html:155 チップ min-height:40px。NG-1(Xアイコン)も該当。_project/evidence/verify-v1/entry-sp-full.png |
-| B-14 | faq.html（details アコーディオン＋カテゴリ絞り込み） | 検証NG(差し戻し) | verify-v1: 軽微。絞り込み(5カテゴリ×PC/SP)・開閉・Enter・#cat-xxx は全てOK（_project/evidence/verify-v1/faq-*-filter-judge.png, faq-sp-open.png）。NG: パンくず「トップ」37×17px、faq.html:83 Xアイコン(NG-1) |
+| B-12 | index: SHARE（ハッシュタグマーキー＋X共有） | 実装済(未検証) | verify-v1 差し戻し対応済（実装担当、未検証）。run.mjs 85/85 PASS |
+| B-13 | entry.html（応募方法・条件・注意・スケジュール表） | 実装済(未検証) | verify-v1 差し戻し対応済（実装担当、未検証）。run.mjs 85/85 PASS |
+| B-14 | faq.html（details アコーディオン＋カテゴリ絞り込み） | 実装済(未検証) | verify-v1 差し戻し対応済（実装担当、未検証）。run.mjs 85/85 PASS |
 | B-15 | OGP・favicon・相対パスのみ・JSエラー/404なし | 検証OK | 3頁とも og/twitter 11タグ、favicon.svg、ogp.jpg 1200×630、/始まり絶対パス0件、JSエラー/404 0件（PC/SP）。run.mjs exists型追加は差分確認し妥当 |
-| B-16 | 未確定箇所に data-tbd を付け、出典のない事実を書かない | 検証NG(差し戻し) | verify-v1: 中。出典なし/確定表現: F-1 第3回オーディエンス賞・グランプリ名(brief無し, SPEC起因→指揮役)、F-2 #歌魂GP 確定的使用(SPEC起因→指揮役)、F-3「募集開始日(2026.12.26)に公開」(entry.html:123,182 faq.html:132, SPEC起因→指揮役)、F-4 faq.html:119「募集開始時に」index.html:388「審査員の発表とあわせて」→「決まり次第」、F-5 index.html:427「ON AIR」、F-6 index.html:283「全エントリー作品を」、F-7 index.html:184「運営発表」→「運営調べ」、data-tbd="D-005"×4 は SPEC§5 の Q-xxx 形式外、表記ゆれ（期間「—」/「〜」、時刻「21:00–22:30」/「21:00 – 22:30」/「21:00〜22:30」） |
-| B-17 | verify-v1 の NG-1〜4・F-1〜F-7・表記ゆれ・コントラストを全件修正（evidence/verify-v1/REPORT.md） | 対応中 | |
+| B-16 | 未確定箇所に data-tbd を付け、出典のない事実を書かない | 実装済(未検証) | verify-v1 差し戻し対応済（実装担当、未検証）。run.mjs 85/85 PASS |
+| B-17 | verify-v1 の NG-1〜4・F-1〜F-7・表記ゆれ・コントラストを全件修正（evidence/verify-v1/REPORT.md） | 実装済(未検証) | verify-v1 差し戻し対応済（実装担当、未検証）。run.mjs 85/85 PASS |
 
 ## 原文ログ
 - 2026-11-29 #1: 「歌魂GPの公式サイトを作りたい。歌踊コレや歌動画、送ってもいいですか？みたいなwebページを作りたい。オーケストレーションしながら作って欲しい。…①やり取りが長くなって、過去の修正案を忘れてしまう ②複数箇所の修正があった際、一部しか直してない ③直しました、と言って、本当は直してない これがないように。」

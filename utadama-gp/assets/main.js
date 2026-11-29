@@ -34,17 +34,32 @@
   /* ---------- SP ハンバーガー → 全画面メニュー（B-01） ---------- */
   var menuBtn = doc.querySelector('.menu-btn');
   var menu = menuBtn ? doc.getElementById(menuBtn.getAttribute('aria-controls')) : null;
+  // メニュー表示中は背面（main / footer / ページトップボタン）を inert にしてフォーカスを閉じ込める
+  var backdrop = Array.prototype.slice.call(doc.querySelectorAll('main, footer, .to-top, .skip-link'));
   function setMenu(open) {
     if (!menuBtn || !menu) return;
     menuBtn.setAttribute('aria-expanded', String(open));
     menuBtn.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
     menu.classList.toggle('is-open', open);
     doc.body.classList.toggle('is-menu-open', open);
+    backdrop.forEach(function (el) {
+      if (open) el.setAttribute('inert', ''); else el.removeAttribute('inert');
+    });
     if (header) header.classList.toggle('is-scrolled', open || (window.scrollY > 24));
     if (open) {
-      var first = menu.querySelector('a');
-      if (first) first.focus({ preventScroll: true });
+      // visibility が visible になった後でフォーカスを移す
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () {
+          var first = menu.querySelector('a');
+          if (first) first.focus({ preventScroll: true });
+        });
+      });
     }
+  }
+  function focusables() {
+    // ヘッダー内（ロゴ・CTA・閉じるボタン）＋メニュー内の操作可能な要素
+    return Array.prototype.slice.call(doc.querySelectorAll('#site-header a, #site-header button, #' + menu.id + ' a'))
+      .filter(function (el) { return el.offsetParent !== null; });
   }
   if (menuBtn && menu) {
     menuBtn.addEventListener('click', function () {
@@ -54,13 +69,24 @@
       if (e.target.closest('a')) setMenu(false);
     });
     doc.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && menuBtn.getAttribute('aria-expanded') === 'true') {
+      if (menuBtn.getAttribute('aria-expanded') !== 'true') return;
+      if (e.key === 'Escape') {
         setMenu(false);
         menuBtn.focus();
+      } else if (e.key === 'Tab') {
+        var list = focusables();
+        if (!list.length) return;
+        var first = list[0], last = list[list.length - 1];
+        var idx = list.indexOf(doc.activeElement);
+        if (e.shiftKey && (doc.activeElement === first || idx === -1)) {
+          e.preventDefault(); last.focus();
+        } else if (!e.shiftKey && (doc.activeElement === last || idx === -1)) {
+          e.preventDefault(); first.focus();
+        }
       }
     });
     window.addEventListener('resize', function () {
-      if (window.innerWidth >= 1100) setMenu(false);
+      if (window.innerWidth >= 1100 && menuBtn.getAttribute('aria-expanded') === 'true') setMenu(false);
     });
   }
 

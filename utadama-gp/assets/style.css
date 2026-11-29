@@ -385,7 +385,7 @@ button { font: inherit; color: inherit; }
 
 .header-cta {
   margin-left: auto;
-  min-height: 40px;
+  min-height: 44px;
   padding: 0 16px;
   font-size: 13px;
   letter-spacing: .04em;
@@ -438,7 +438,7 @@ button { font: inherit; color: inherit; }
   opacity: 0;
   transition: opacity .25s ease, visibility .25s ease;
 }
-.sp-menu.is-open { visibility: visible; opacity: 1; }
+.sp-menu.is-open { visibility: visible; opacity: 1; transition: opacity .25s ease, visibility 0s; }
 .sp-menu__title {
   margin-bottom: 12px;
   font-family: var(--font-en);
@@ -1361,22 +1361,13 @@ button { font: inherit; color: inherit; }
   padding: 4px 14px;
   border-radius: 6px;
   border: 2px solid var(--neon-glow);
-  font-family: var(--font-en);
-  font-weight: 700;
+  font-weight: 900;
   font-size: 13px;
-  letter-spacing: .3em;
-  padding-left: calc(14px + .3em);
+  letter-spacing: .2em;
+  padding-left: calc(14px + .2em);
   color: var(--neon-core);
   text-shadow: var(--neon-shadow-soft);
   box-shadow: 0 0 12px rgba(255, 59, 92, .55), inset 0 0 10px rgba(255, 59, 92, .35);
-}
-.onair::before {
-  content: "";
-  width: 8px; height: 8px;
-  border-radius: 50%;
-  background: var(--neon-glow);
-  box-shadow: 0 0 8px var(--neon-glow);
-  animation: rec-blink 1.6s ease-in-out infinite;
 }
 .live-box__kind { margin-top: 16px; font-size: 15px; font-weight: 900; color: var(--muted); }
 .live-date {
@@ -1453,10 +1444,10 @@ button { font: inherit; color: inherit; }
   display: inline-block;
   padding: 0 8px;
   border-radius: 4px;
-  background: var(--neon-glow);
+  background: #b8102c;
   color: #fff;
   font-family: var(--font-en);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: .14em;
 }
@@ -1627,7 +1618,15 @@ button { font: inherit; color: inherit; }
   list-style: none;
 }
 .breadcrumb li + li::before { content: "›"; margin-right: 6px; }
-.breadcrumb a { color: var(--muted); }
+.breadcrumb a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 6px;
+  color: var(--muted);
+}
+.breadcrumb li { display: inline-flex; align-items: center; }
 
 /* ページ内ジャンプ（チップ） */
 .chips {
@@ -2104,8 +2103,7 @@ button { font: inherit; color: inherit; }
   .points { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .judges { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
   .judge-card__body { padding: 16px 18px 18px; }
-  .awards { grid-template-columns: 1.2fr 1fr 1fr; }
-  .award--gp { grid-column: auto; }
+  .awards--past { grid-template-columns: 1fr 1fr; }
   .past-prizes__list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .past-prizes__list li { flex-direction: column; align-items: flex-start; }
   .live-box { padding: 44px 48px; }
@@ -2138,3 +2136,53 @@ button { font: inherit; color: inherit; }
 .faq-item summary > span:last-child { word-break: auto-phrase; }
 .btn__ext { fill: currentColor; }
 .archive__body .label { align-self: flex-start; }
+
+/* AWARD v0.2: 第3回は未定、過去回の実績を表示 */
+.award-now {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 22px 20px;
+  border-color: rgba(254, 188, 92, .6);
+  background:
+    radial-gradient(80% 80% at 100% 0%, rgba(254, 188, 92, .18), transparent 60%),
+    linear-gradient(180deg, #2a1410, var(--surface));
+}
+.award-now .award__icon {
+  flex: none;
+  background: radial-gradient(circle at 35% 30%, #ffe2a8, #febc5c 55%, #e5832d);
+  border-color: transparent;
+  color: #3b1500;
+}
+.award-now__title { font-size: 18px; font-weight: 900; color: #fff0d6; line-height: 1.5; }
+.award-now__text { font-size: 14px; color: var(--accent); font-weight: 700; }
+.awards-past__lead {
+  margin: 36px 0 14px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--muted);
+}
+.prize-list { list-style: none; display: grid; gap: 10px; }
+.prize-list li {
+  display: grid;
+  gap: 4px;
+  padding: 12px 14px;
+  border-radius: var(--r-s);
+  background: rgba(11, 5, 7, .55);
+  border: 1px solid var(--line);
+  font-size: 14px;
+  line-height: 1.7;
+}
+.prize-list__name {
+  justify-self: start;
+  padding: 1px 10px;
+  border-radius: 999px;
+  background: var(--grad-curtain);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: .04em;
+}
