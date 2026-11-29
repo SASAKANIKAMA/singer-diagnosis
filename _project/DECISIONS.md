@@ -10,3 +10,5 @@
 | D-004 | 2026-11-29 | 公開は GitHub Pages。URL は `https://sasakanikama.github.io/singer-diagnosis/utadama-gp/`（予定） | ユーザー指示 R-002-e |
 | D-005 | 2026-11-29 | 審査員向けの内部事項（採点表・依頼事項）はサイトに載せない。オーディエンス投票は「検討中」のため確定表現にしない | 企画書は審査員向け資料のため |
 | D-006 | 2026-11-29 | ルート直下の既存診断サイトは触らない | 別サイト |
+| D-007 | 2026-11-29 | クラウド環境 `singer-diagnosis` を作成し、youtube / x / note / lit.link / utaodo-collection.jp 等への通信を許可 | 過去開催・参考サイト調査のため（Default 環境はこれらを遮断） |
+| D-008 | 2026-11-29 | GitHub への push が 403。権限が直るまでローカルにコミットを溜める | Claude GitHub App 未接続 |
