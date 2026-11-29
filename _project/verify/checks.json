@@ -449,5 +449,89 @@
   "type": "not-text",
   "text": "～",
   "desc": "D-010 区切りは「〜」のみ（verify-v2）"
+ },
+ {
+  "id": "V3-01-結城碧賞",
+  "page": "/utadama-gp/",
+  "type": "text",
+  "text": "結城碧賞",
+  "desc": "N-1 第1回審査員賞を3賞で表記（verify-v3）"
+ },
+ {
+  "id": "V3-01-プレコ賞",
+  "page": "/utadama-gp/",
+  "type": "text",
+  "text": "プレコ賞",
+  "desc": "N-1 第1回審査員賞を3賞で表記（verify-v3）"
+ },
+ {
+  "id": "V3-01-ogi-賞",
+  "page": "/utadama-gp/",
+  "type": "text",
+  "text": "ogi-賞",
+  "desc": "N-1 第1回審査員賞を3賞で表記（verify-v3）"
+ },
+ {
+  "id": "V3-02",
+  "page": "/utadama-gp/",
+  "type": "css",
+  "selector": ".logo",
+  "property": "minHeight",
+  "equals": "44px",
+  "viewports": [
+   "sp"
+  ],
+  "desc": "N-2 SPロゴのタップ領域44px（verify-v3）"
+ },
+ {
+  "id": "V3-030",
+  "page": "/utadama-gp/",
+  "type": "not-text",
+  "text": " 〜",
+  "desc": "N-4 「〜」前後にスペースなし（verify-v3）"
+ },
+ {
+  "id": "V3-031",
+  "page": "/utadama-gp/",
+  "type": "not-text",
+  "text": "〜 ",
+  "desc": "N-4 「〜」前後にスペースなし（verify-v3）"
+ },
+ {
+  "id": "V3-032",
+  "page": "/utadama-gp/entry.html",
+  "type": "not-text",
+  "text": " 〜",
+  "desc": "N-4 「〜」前後にスペースなし（verify-v3）"
+ },
+ {
+  "id": "V3-033",
+  "page": "/utadama-gp/entry.html",
+  "type": "not-text",
+  "text": "〜 ",
+  "desc": "N-4 「〜」前後にスペースなし（verify-v3）"
+ },
+ {
+  "id": "V3-034",
+  "page": "/utadama-gp/faq.html",
+  "type": "not-text",
+  "text": " 〜",
+  "desc": "N-4 「〜」前後にスペースなし（verify-v3）"
+ },
+ {
+  "id": "V3-035",
+  "page": "/utadama-gp/faq.html",
+  "type": "not-text",
+  "text": "〜 ",
+  "desc": "N-4 「〜」前後にスペースなし（verify-v3）"
+ },
+ {
+  "id": "V3-04",
+  "page": "/utadama-gp/",
+  "type": "css",
+  "selector": ".btn--primary",
+  "property": "backgroundImage",
+  "equals": "linear-gradient(135deg, rgb(224, 29, 68) 0%, rgb(197, 19, 58) 55%, rgb(158, 12, 43) 100%)",
+  "desc": "N-5 主ボタンのグラデ（明端 #e01d44 で白文字 4.74:1）（verify-v3）"
  }
 ]
