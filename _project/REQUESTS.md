@@ -38,7 +38,7 @@
 | B-16 | 未確定箇所に data-tbd を付け、出典のない事実を書かない | 検証OK | verify-v2: data-tbd 21箇所(Q-006×18, D-005×3)。全ページの日付・曜日・数字・人名・URL・賞を brief/past-events【確認】と照合し不一致なし（REPORT.md §4） |
 | B-17 | verify-v1 の NG-1〜4・F-1〜F-7・表記ゆれ・コントラストを全件修正（evidence/verify-v1/REPORT.md） | 検証OK | verify-v2: 全15件消化を実ブラウザで確認（_project/evidence/verify-v2/REPORT.md §2）。run.mjs 114/114 PASS（検証担当がV2-xx 27件追加） |
 
-| B-18 | verify-v2 の N-1/N-2/N-4/N-5 修正（第1回審査員賞を3賞表記、ロゴ44px、未使用CSS削除・「〜」前後スペース統一、主ボタンのコントラスト） | 対応中 | evidence/verify-v2/REPORT.md |
+| B-18 | verify-v2 の N-1/N-2/N-4/N-5 修正（第1回審査員賞を3賞表記、ロゴ44px、未使用CSS削除・「〜」前後スペース統一、主ボタンのコントラスト） | 実装済(未検証) | 実装担当対応済（未検証）。index.html:391-393、style.css:218/341-343/782/1025、entry.html の「〜」4か所。run.mjs 114/114 PASS |
 | B-19 | SPEC.md の不整合修正（N-3） | 実装済(未検証) | SPEC v0.4（指揮役が修正） |
 
 ## 原文ログ

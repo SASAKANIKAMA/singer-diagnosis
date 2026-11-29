@@ -215,7 +215,7 @@ button { font: inherit; color: inherit; }
   transition: transform .2s ease-out, box-shadow .2s ease-out, background-color .2s ease-out, color .2s ease-out, border-color .2s ease-out;
 }
 .btn--primary {
-  background: linear-gradient(135deg, #ff4a68 0%, #e3193f 55%, #b30f30 100%);
+  background: linear-gradient(135deg, #e01d44 0%, #c5133a 55%, #9e0c2b 100%);
   color: #fff;
   box-shadow: 0 6px 18px rgba(255, 59, 92, .38), inset 0 1px 0 rgba(255, 255, 255, .25);
 }
@@ -339,7 +339,8 @@ button { font: inherit; color: inherit; }
 
 .logo {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
+  min-height: 44px;
   font-family: var(--font-logo);
   font-size: 24px;
   line-height: 1;
@@ -778,7 +779,7 @@ button { font: inherit; color: inherit; }
   margin-left: 1px;
   color: var(--muted);
 }
-.date-pill__date .sep { margin-inline: 4px; color: var(--neon); }
+.date-pill__date .sep { color: var(--neon); }
 .date-pill__date .time { color: var(--accent); }
 
 .hero .btn-row { margin-top: 28px; }
@@ -1021,7 +1022,7 @@ button { font: inherit; color: inherit; }
   font-weight: 700;
   color: var(--muted);
 }
-.tl-item__date .sep { margin-inline: 2px; color: var(--neon); }
+.tl-item__date .sep { color: var(--neon); }
 .tl-item__meta { margin-top: 6px; }
 .tl-item--live .tl-item__num {
   border-color: var(--accent);
@@ -2012,10 +2013,6 @@ button { font: inherit; color: inherit; }
   50% { transform: scaleY(1); transform-origin: top; }
   51% { transform: scaleY(1); transform-origin: bottom; }
   100% { transform: scaleY(0); transform-origin: bottom; }
-}
-@keyframes rec-blink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: .25; }
 }
 @keyframes xfade {
   0% { opacity: 0; }
