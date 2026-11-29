@@ -329,5 +329,125 @@
   "type": "not-text",
   "text": "近日発表",
   "desc": "SPEC v0.3 時期の約束をしない"
+ },
+ {
+  "id": "V2-01",
+  "page": "/utadama-gp/",
+  "type": "not-text",
+  "text": "#歌魂GP",
+  "desc": "F-2 第3回ハッシュタグを確定扱いしない（verify-v2）"
+ },
+ {
+  "id": "V2-02",
+  "page": "/utadama-gp/",
+  "type": "exists",
+  "selector": "a#share-x:not([href*='%23'])",
+  "desc": "F-2 X共有文にハッシュタグ(%23)を入れない（verify-v2）"
+ },
+ {
+  "id": "V2-03",
+  "page": "/utadama-gp/",
+  "type": "not-text",
+  "text": "グランプリ",
+  "desc": "F-1 第3回の賞名を書かない（verify-v2）"
+ },
+ {
+  "id": "V2-04",
+  "page": "/utadama-gp/",
+  "type": "css",
+  "selector": ".header-cta",
+  "property": "minHeight",
+  "equals": "44px",
+  "viewports": [
+   "sp"
+  ],
+  "desc": "NG-2 SPヘッダーCTA 44px（verify-v2）"
+ },
+ {
+  "id": "V2-05",
+  "page": "/utadama-gp/entry.html",
+  "type": "css",
+  "selector": ".breadcrumb a",
+  "property": "minHeight",
+  "equals": "44px",
+  "viewports": [
+   "sp"
+  ],
+  "desc": "NG-4 パンくず 44px（verify-v2）"
+ },
+ {
+  "id": "V2-06",
+  "page": "/utadama-gp/entry.html",
+  "type": "css",
+  "selector": ".chip",
+  "property": "minHeight",
+  "equals": "44px",
+  "viewports": [
+   "sp"
+  ],
+  "desc": "NG-4 チップ 44px（verify-v2）"
+ },
+ {
+  "id": "V2-1i0",
+  "page": "/utadama-gp/",
+  "type": "not-text",
+  "text": "—",
+  "desc": "D-010 区切りは「〜」のみ（verify-v2）"
+ },
+ {
+  "id": "V2-1i1",
+  "page": "/utadama-gp/",
+  "type": "not-text",
+  "text": "–",
+  "desc": "D-010 区切りは「〜」のみ（verify-v2）"
+ },
+ {
+  "id": "V2-1i2",
+  "page": "/utadama-gp/",
+  "type": "not-text",
+  "text": "～",
+  "desc": "D-010 区切りは「〜」のみ（verify-v2）"
+ },
+ {
+  "id": "V2-1e0",
+  "page": "/utadama-gp/entry.html",
+  "type": "not-text",
+  "text": "—",
+  "desc": "D-010 区切りは「〜」のみ（verify-v2）"
+ },
+ {
+  "id": "V2-1e1",
+  "page": "/utadama-gp/entry.html",
+  "type": "not-text",
+  "text": "–",
+  "desc": "D-010 区切りは「〜」のみ（verify-v2）"
+ },
+ {
+  "id": "V2-1e2",
+  "page": "/utadama-gp/entry.html",
+  "type": "not-text",
+  "text": "～",
+  "desc": "D-010 区切りは「〜」のみ（verify-v2）"
+ },
+ {
+  "id": "V2-1f0",
+  "page": "/utadama-gp/faq.html",
+  "type": "not-text",
+  "text": "—",
+  "desc": "D-010 区切りは「〜」のみ（verify-v2）"
+ },
+ {
+  "id": "V2-1f1",
+  "page": "/utadama-gp/faq.html",
+  "type": "not-text",
+  "text": "–",
+  "desc": "D-010 区切りは「〜」のみ（verify-v2）"
+ },
+ {
+  "id": "V2-1f2",
+  "page": "/utadama-gp/faq.html",
+  "type": "not-text",
+  "text": "～",
+  "desc": "D-010 区切りは「〜」のみ（verify-v2）"
  }
 ]

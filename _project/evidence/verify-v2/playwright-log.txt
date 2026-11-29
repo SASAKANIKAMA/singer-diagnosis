@@ -1,0 +1,70 @@
+[index-pc] overflow {"sw":1280,"cw":1280} errors [] bad []
+[index-pc] contrast fails []
+[index-pc] font<11px ["btn__arrow:10","hero__scroll:10","label:10","label label--accent:10"]
+[index-pc] share {"text":"ネットに埋もれた「魂、震わす歌ってみた」を発掘する🔥\n歌魂GP2027","url":"https://sasakanikama.github.io/singer-diagnosis/utadama-gp/","marquee":"魂、震わす歌ってみた 🔥 再生数では測れない熱 🔥 魂、震わす歌ってみた 🔥 再生数では測れない熱 🔥 魂、震わす歌ってみた 🔥 再生数では測れない熱","hashInShare":false}
+[index-pc] onair {"text":"配信予定","anim":"none","beforeAnim":"none","beforeContent":"none"}
+[index-pc] award text AWARD | 賞 | 第3回の賞・副賞 | 決まり次第、公式Xでお知らせします。 | これまでの歌魂GPでは、こんな賞が贈られました。 | VOL.1 ／ 2023 | 第1回 歌魂GP2023 | GP | 無償MIX権＆YouTube広告 | 審査員賞 | 審査員とのコラボ歌ってみた制作権／書き下ろし楽曲の提供／アイコンやMVに使える一枚絵の提供 | オーディエンス賞 | オーディエンスから最も支持された1作品 | VOL.2 ／ 2025 | 第2回 歌魂GP2025 | 優勝 | 賞金 10,000円（PayPayまたはアマギフ） | 審査員特別賞 | ボカロPによるオリジナル曲の提供 | ※過去大会の実績です。第3回の内容とは異なる場合があります。 | エントリー要項を見る | ▶
+[entry-pc] overflow {"sw":1280,"cw":1280} errors [] bad []
+[entry-pc] contrast fails []
+[entry-pc] font<11px ["btn__arrow:10"]
+[faq-pc] overflow {"sw":1280,"cw":1280} errors [] bad []
+[faq-pc] contrast fails []
+[faq-pc] font<11px ["btn__arrow:10","faq-item__cat:10"]
+[faq-pc] filter judge ["judge","judge","judge"]
+faq empty el has-empty
+[index-sp] overflow {"sw":390,"cw":390} errors [] bad []
+[index-sp] tap<44 [{"t":"本文へスキップ","cls":"skip-link","w":139,"h":44,"inline":false},{"t":"歌魂🔥GP","cls":"logo","w":122,"h":24,"inline":false},{"t":"歌魂🔥GP","cls":"logo","w":171,"h":34,"inline":false}]
+[index-sp] focus after open {"tag":"A","text":"ABOUT歌魂GPとは","inMenu":true}
+[index-sp] menu X icon {"w":18,"h":18,"href":"#i-x","sym":true}
+[index-sp] menu/header taps [{"t":"歌魂🔥GP","w":122,"h":24},{"t":"エントリー要項","w":131,"h":44},{"t":"","w":44,"h":44},{"t":"ABOUT歌魂GPとは","w":174,"h":64},{"t":"SCHEDULEスケジュール","w":174,"h":64},{"t":"POINT審査の5つの柱","w":174,"h":64},{"t":"JUDGES審査員","w":174,"h":64},{"t":"AWARD賞","w":174,"h":64},{"t":"LIVE結果発表配信","w":174,"h":64},{"t":"ARCHIVE過去の大会","w":174,"h":64},{"t":"FAQよくある質問","w":174,"h":64},{"t":"エントリー要項を見る ▶","w":358,"h":52},{"t":"公式X","w":95,"h":44}]
+[index-sp] Tab seq SCHEDULEスケジュ > POINT審査の5つの柱 > JUDGES審査員 > AWARD賞 > LIVE結果発表配信 > ARCHIVE過去の大会 > FAQよくある質問 > エントリー要項を見る ▶ > 公式X > 歌魂🔥GP > エントリー要項 >  > ABOUT歌魂GPとは > SCHEDULEスケジュ > POINT審査の5つの柱 > JUDGES審査員 > AWARD賞 > LIVE結果発表配信 > ARCHIVE過去の大会 > FAQよくある質問
+[index-sp] ShiftTab seq ARCHIVE過去の大会 < LIVE結果発表配信 < AWARD賞 < JUDGES審査員 < POINT審査の5つの柱 < SCHEDULEスケジュ < ABOUT歌魂GPとは <  < エントリー要項 < 歌魂🔥GP < 公式X < エントリー要項を見る ▶ < FAQよくある質問 < ARCHIVE過去の大会 < LIVE結果発表配信 < AWARD賞 < JUDGES審査員 < POINT審査の5つの柱 < SCHEDULEスケジュ < ABOUT歌魂GPとは
+[index-sp] trap escaped? false
+[index-sp] inert while open [true,true]
+[index-sp] after Esc {"exp":"false","open":false,"focus":"menu-btn","inert":[false,false],"vis":"hidden"}
+[index-sp] after link click http://localhost:42947/utadama-gp/index.html#award false
+[index-sp] contrast fails []
+[index-sp] font<11px ["btn__arrow:10","hero__scroll:10","label:10","label label--accent:10"]
+[index-sp] share {"text":"ネットに埋もれた「魂、震わす歌ってみた」を発掘する🔥\n歌魂GP2027","url":"https://sasakanikama.github.io/singer-diagnosis/utadama-gp/","marquee":"魂、震わす歌ってみた 🔥 再生数では測れない熱 🔥 魂、震わす歌ってみた 🔥 再生数では測れない熱 🔥 魂、震わす歌ってみた 🔥 再生数では測れない熱","hashInShare":false}
+[index-sp] onair {"text":"配信予定","anim":"none","beforeAnim":"none","beforeContent":"none"}
+[index-sp] award text AWARD | 賞 | 第3回の賞・副賞 | 決まり次第、公式Xでお知らせします。 | これまでの歌魂GPでは、こんな賞が贈られました。 | VOL.1 ／ 2023 | 第1回 歌魂GP2023 | GP | 無償MIX権＆YouTube広告 | 審査員賞 | 審査員とのコラボ歌ってみた制作権／書き下ろし楽曲の提供／アイコンやMVに使える一枚絵の提供 | オーディエンス賞 | オーディエンスから最も支持された1作品 | VOL.2 ／ 2025 | 第2回 歌魂GP2025 | 優勝 | 賞金 10,000円（PayPayまたはアマギフ） | 審査員特別賞 | ボカロPによるオリジナル曲の提供 | ※過去大会の実績です。第3回の内容とは異なる場合があります。 | エントリー要項を見る | ▶
+[entry-sp] overflow {"sw":390,"cw":390} errors [] bad []
+[entry-sp] tap<44 [{"t":"本文へスキップ","cls":"skip-link","w":139,"h":44,"inline":false},{"t":"歌魂🔥GP","cls":"logo","w":122,"h":24,"inline":false},{"t":"@utaite_damashii","cls":"","w":135,"h":21,"inline":true},{"t":"@歌魂GP","cls":"","w":65,"h":21,"inline":true},{"t":"トップページの「賞」","cls":"","w":128,"h":19,"inline":true},{"t":"歌魂🔥GP","cls":"logo","w":171,"h":34,"inline":false}]
+[entry-sp] focus after open {"tag":"A","text":"ABOUT歌魂GPとは","inMenu":true}
+[entry-sp] menu X icon {"w":18,"h":18,"href":"#i-x","sym":true}
+[entry-sp] menu/header taps [{"t":"歌魂🔥GP","w":122,"h":24},{"t":"エントリー要項","w":131,"h":44},{"t":"","w":44,"h":44},{"t":"ABOUT歌魂GPとは","w":174,"h":64},{"t":"SCHEDULEスケジュール","w":174,"h":64},{"t":"POINT審査の5つの柱","w":174,"h":64},{"t":"JUDGES審査員","w":174,"h":64},{"t":"AWARD賞","w":174,"h":64},{"t":"LIVE結果発表配信","w":174,"h":64},{"t":"ARCHIVE過去の大会","w":174,"h":64},{"t":"FAQよくある質問","w":174,"h":64},{"t":"エントリー要項を見る ▶","w":358,"h":52},{"t":"公式X","w":95,"h":44}]
+[entry-sp] Tab seq SCHEDULEスケジュ > POINT審査の5つの柱 > JUDGES審査員 > AWARD賞 > LIVE結果発表配信 > ARCHIVE過去の大会 > FAQよくある質問 > エントリー要項を見る ▶ > 公式X > 歌魂🔥GP > エントリー要項 >  > ABOUT歌魂GPとは > SCHEDULEスケジュ > POINT審査の5つの柱 > JUDGES審査員 > AWARD賞 > LIVE結果発表配信 > ARCHIVE過去の大会 > FAQよくある質問
+[entry-sp] ShiftTab seq ARCHIVE過去の大会 < LIVE結果発表配信 < AWARD賞 < JUDGES審査員 < POINT審査の5つの柱 < SCHEDULEスケジュ < ABOUT歌魂GPとは <  < エントリー要項 < 歌魂🔥GP < 公式X < エントリー要項を見る ▶ < FAQよくある質問 < ARCHIVE過去の大会 < LIVE結果発表配信 < AWARD賞 < JUDGES審査員 < POINT審査の5つの柱 < SCHEDULEスケジュ < ABOUT歌魂GPとは
+[entry-sp] trap escaped? false
+[entry-sp] inert while open [true,true]
+[entry-sp] after Esc {"exp":"false","open":false,"focus":"menu-btn","inert":[false,false],"vis":"hidden"}
+[entry-sp] after link click http://localhost:42947/utadama-gp/index.html#award false
+[entry-sp] contrast fails []
+[entry-sp] font<11px ["btn__arrow:10"]
+[faq-sp] overflow {"sw":390,"cw":390} errors [] bad []
+[faq-sp] tap<44 [{"t":"本文へスキップ","cls":"skip-link","w":139,"h":44,"inline":false},{"t":"歌魂🔥GP","cls":"logo","w":122,"h":24,"inline":false},{"t":"公式X","cls":"","w":39,"h":21,"inline":true},{"t":"公式X","cls":"","w":39,"h":21,"inline":true},{"t":"エントリー要項","cls":"","w":104,"h":21,"inline":true},{"t":"歌魂GP 公式YouTubeチャンネル","cls":"","w":220,"h":21,"inline":true},{"t":"笹かにかま","cls":"","w":74,"h":21,"inline":true},{"t":"miyakan。","cls":"","w":78,"h":21,"inline":true},{"t":"アーカイブ","cls":"","w":73,"h":21,"inline":true},{"t":"アーカイブ","cls":"","w":73,"h":21,"inline":true},{"t":"歌魂GP 公式X（@utaite_damashii）","cls":"","w":258,"h":21,"inline":true},{"t":"歌魂🔥GP","cls":"logo","w":171,"h":34,"inline":false}]
+[faq-sp] focus after open {"tag":"A","text":"ABOUT歌魂GPとは","inMenu":true}
+[faq-sp] menu X icon {"w":18,"h":18,"href":"#i-x","sym":true}
+[faq-sp] menu/header taps [{"t":"歌魂🔥GP","w":122,"h":24},{"t":"エントリー要項","w":131,"h":44},{"t":"","w":44,"h":44},{"t":"ABOUT歌魂GPとは","w":174,"h":64},{"t":"SCHEDULEスケジュール","w":174,"h":64},{"t":"POINT審査の5つの柱","w":174,"h":64},{"t":"JUDGES審査員","w":174,"h":64},{"t":"AWARD賞","w":174,"h":64},{"t":"LIVE結果発表配信","w":174,"h":64},{"t":"ARCHIVE過去の大会","w":174,"h":64},{"t":"FAQよくある質問","w":174,"h":64},{"t":"エントリー要項を見る ▶","w":358,"h":52},{"t":"公式X","w":95,"h":44}]
+[faq-sp] Tab seq SCHEDULEスケジュ > POINT審査の5つの柱 > JUDGES審査員 > AWARD賞 > LIVE結果発表配信 > ARCHIVE過去の大会 > FAQよくある質問 > エントリー要項を見る ▶ > 公式X > 歌魂🔥GP > エントリー要項 >  > ABOUT歌魂GPとは > SCHEDULEスケジュ > POINT審査の5つの柱 > JUDGES審査員 > AWARD賞 > LIVE結果発表配信 > ARCHIVE過去の大会 > FAQよくある質問
+[faq-sp] ShiftTab seq ARCHIVE過去の大会 < LIVE結果発表配信 < AWARD賞 < JUDGES審査員 < POINT審査の5つの柱 < SCHEDULEスケジュ < ABOUT歌魂GPとは <  < エントリー要項 < 歌魂🔥GP < 公式X < エントリー要項を見る ▶ < FAQよくある質問 < ARCHIVE過去の大会 < LIVE結果発表配信 < AWARD賞 < JUDGES審査員 < POINT審査の5つの柱 < SCHEDULEスケジュ < ABOUT歌魂GPとは
+[faq-sp] trap escaped? false
+[faq-sp] inert while open [true,true]
+[faq-sp] after Esc {"exp":"false","open":false,"focus":"menu-btn","inert":[false,false],"vis":"hidden"}
+[faq-sp] after link click http://localhost:42947/utadama-gp/index.html#award false
+[faq-sp] contrast fails []
+[faq-sp] font<11px ["btn__arrow:10","faq-item__cat:10"]
+[faq-sp] filter judge ["judge","judge","judge"]
+faq empty el has-empty
+[index] reduce running anims 0
+[index] normal running anims 19
+[entry] reduce running anims 0
+[entry] normal running anims 2
+[faq] reduce running anims 0
+[faq] normal running anims 2
+[index] ext links ["https://x.com/utaite_damashii","https://x.com/SASAKANIKAMA","https://x.com/orega_miyakan","https://www.youtube.com/@%E6%AD%8C%E9%AD%82GP","https://www.youtube.com/watch?v=GKIW2a4lQu8","https://www.youtube.com/playlist?list=PLUDbhB0MdTLE60jACANG1yfjZNwNmU_7l","https://www.youtube.com/watch?v=6M6jJm2YU98","https://www.youtube.com/playlist?list=PLUDbhB0MdTLGfN6GYOpRhMJY62MJK45AG","https://x.com/intent/post?text=%E3%83%8D%E3%83%83%E3%83%88%E3%81%AB%E5%9F%8B%E3%82%82%E3%82%8C%E3%81%9F%E3%80%8C%E9%AD%82%E3%80%81%E9%9C%87%E3%82%8F%E3%81%99%E6%AD%8C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F%E3%80%8D%E3%82%92%E7%99%BA%E6%8E%98%E3%81%99%E3%82%8B%F0%9F%94%A5%0A%E6%AD%8C%E9%AD%82GP2027&url=https%3A%2F%2Fsasakanikama.github.io%2Fsinger-diagnosis%2Futadama-gp%2F"]
+[index] meta ["viewport=width=device-width, initial-scale=1, viewport-fit=cover","description=第3回「歌魂GP2027」公式サイト。ネットに埋もれた「魂、震わす歌ってみた」を発掘する歌ってみたコンテスト。エントリー募集 2026.12.26(土)〜2027.1.1(金)、結果発表配信 2027.1.10(日) 21:00〜 歌魂GP公式YouTubeチャンネルにて。","theme-color=#0b0507","og:type=website","og:site_name=歌魂GP 公式サイト","og:title=歌魂GP2027 公式サイト","og:description=ネットに埋もれた「魂、震わす歌ってみた」を発掘する。エントリー募集 2026.12.26(土)〜2027.1.1(金)／結果発表配信 2027.1.10(日) 21:00〜","og:url=https://sasakanikama.github.io/singer-diagnosis/utadama-gp/","og:image=https://sasakanikama.github.io/singer-diagnosis/utadama-gp/assets/ogp.jpg","og:image:width=1200","og:image:height=630","og:locale=ja_JP","twitter:card=summary_large_image","twitter:site=@utaite_damashii"]
+[entry] ext links ["https://x.com/utaite_damashii","https://www.youtube.com/@%E6%AD%8C%E9%AD%82GP","https://x.com/SASAKANIKAMA"]
+[entry] meta ["viewport=width=device-width, initial-scale=1, viewport-fit=cover","description=歌魂GP2027 のエントリー要項。エントリー募集 2026.12.26(土)〜2027.1.1(金)。応募方法の詳細は、決まり次第、公式Xでお知らせします。","theme-color=#0b0507","og:type=article","og:site_name=歌魂GP 公式サイト","og:title=エントリー要項｜歌魂GP2027","og:description=エントリー募集 2026.12.26(土)〜2027.1.1(金)。応募方法の詳細は、決まり次第、公式Xでお知らせします。","og:url=https://sasakanikama.github.io/singer-diagnosis/utadama-gp/entry.html","og:image=https://sasakanikama.github.io/singer-diagnosis/utadama-gp/assets/ogp.jpg","og:image:width=1200","og:image:height=630","og:locale=ja_JP","twitter:card=summary_large_image","twitter:site=@utaite_damashii"]
+[faq] ext links ["https://x.com/utaite_damashii","https://www.youtube.com/@%E6%AD%8C%E9%AD%82GP","https://x.com/SASAKANIKAMA","https://x.com/orega_miyakan","https://www.youtube.com/watch?v=GKIW2a4lQu8","https://www.youtube.com/watch?v=6M6jJm2YU98"]
+[faq] meta ["viewport=width=device-width, initial-scale=1, viewport-fit=cover","description=歌魂GP2027 のよくある質問。エントリー・審査・配信についてお答えします。","theme-color=#0b0507","og:type=article","og:site_name=歌魂GP 公式サイト","og:title=よくある質問｜歌魂GP2027","og:description=歌魂GP2027 のエントリー・審査・配信についてのよくある質問。","og:url=https://sasakanikama.github.io/singer-diagnosis/utadama-gp/faq.html","og:image=https://sasakanikama.github.io/singer-diagnosis/utadama-gp/assets/ogp.jpg","og:image:width=1200","og:image:height=630","og:locale=ja_JP","twitter:card=summary_large_image","twitter:site=@utaite_damashii"]
