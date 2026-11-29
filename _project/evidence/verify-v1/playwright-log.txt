@@ -1,0 +1,60 @@
+[anchors index.html pc] all ok (15 checked)
+  gnav #about: h2top=264 headerBottom=72 OK(visible)
+  gnav #schedule: h2top=265 headerBottom=72 OK(visible)
+  gnav #judges: h2top=265 headerBottom=72 OK(visible)
+  gnav #award: h2top=264 headerBottom=72 OK(visible)
+  gnav #live: h2top=265 headerBottom=72 OK(visible)
+  gnav #archive: h2top=265 headerBottom=72 OK(visible)
+  PC header items: [["ABOUT",76,44,true],["SCHEDULE",102,44,true],["JUDGES",84,44,true],["AWARD",81,44,true],["LIVE",56,44,true],["ARCHIVE",92,44,true],["FAQ",55,44,true],["エントリー要項",150,44,true]]
+[anchors entry.html pc] all ok (17 checked)
+[anchors faq.html pc] all ok (13 checked)
+[anchors index.html sp] all ok (15 checked)
+[anchors entry.html sp] all ok (17 checked)
+[anchors faq.html sp] all ok (13 checked)
+[ext] https://x.com/utaite_damashii  <- index.html,entry.html,faq.html
+[ext] https://x.com/SASAKANIKAMA  <- index.html,entry.html,faq.html
+[ext] https://x.com/orega_miyakan  <- index.html,faq.html
+[ext] https://www.youtube.com/@歌魂GP  <- index.html,entry.html,faq.html
+[ext] https://www.youtube.com/watch?v=GKIW2a4lQu8  <- index.html,faq.html
+[ext] https://www.youtube.com/playlist?list=PLUDbhB0MdTLE60jACANG1yfjZNwNmU_7l  <- index.html
+[ext] https://www.youtube.com/watch?v=6M6jJm2YU98  <- index.html,faq.html
+[ext] https://www.youtube.com/playlist?list=PLUDbhB0MdTLGfN6GYOpRhMJY62MJK45AG  <- index.html
+[ext] https://x.com/intent/post?text=ネットに埋もれた「魂、震わす歌ってみた」を発掘する🔥
+歌魂GP2027 %23歌魂GP&url=https%3A%2F%2Fsasakanikama.github.io%2Fsinger-diagnosis%2Futadama-gp%2F  <- index.html
+[share] host=x.com/intent/post text="ネットに埋もれた「魂、震わす歌ってみた」を発掘する🔥\n歌魂GP2027 #歌魂GP" url=https://sasakanikama.github.io/singer-diagnosis/utadama-gp/
+[faq pc] filter entry: visible=3/12 wrong=0 pressed=entry
+[faq pc] filter judge: visible=3/12 wrong=0 pressed=judge
+[faq pc] filter live: visible=3/12 wrong=0 pressed=live
+[faq pc] filter other: visible=3/12 wrong=0 pressed=other
+[faq pc] filter all: visible=12/12 wrong=0 pressed=all
+[faq pc] accordion: opened=true answerHeight=87 closedAgain=true
+[faq pc] keyboard Enter opens: true
+[faq pc] #cat-live: pressed=all
+[faq sp] filter entry: visible=3/12 wrong=0 pressed=entry
+[faq sp] filter judge: visible=3/12 wrong=0 pressed=judge
+[faq sp] filter live: visible=3/12 wrong=0 pressed=live
+[faq sp] filter other: visible=3/12 wrong=0 pressed=other
+[faq sp] filter all: visible=12/12 wrong=0 pressed=all
+[faq sp] accordion: opened=true answerHeight=142 closedAgain=true
+[faq sp] keyboard Enter opens: true
+[faq sp] #cat-live: pressed=all
+[motion no-preference] running=["CSSTransition@sec-head reveal is-armed","curtain-sheen@curtain","spot-breathe@spotlight","neon-flicker@neon-logo__main","fire-flicker@neon-logo__fire","neon-flicker-year@neon-logo__year","scroll-line@hero__scroll","xfade@judge-ph","xfade@judge-ph judge-ph--b","xfade@judge-ph judge-ph--c","rec-blink@onair","marquee@marquee__track"] neonAnim=neon-flicker marquee t0=matrix(1, 0, 0, 1, -92.6836, 0) t+1s=matrix(1, 0, 0, 1, -145.15, 0) revealOpacities=0.0733508,0.0648122 hiddenRevealAfterScroll=7 scrollBehavior=smooth
+[motion reduce] running=[] neonAnim=none marquee t0=none t+1s=none revealOpacities=1 hiddenRevealAfterScroll=0 scrollBehavior=auto
+[contrast index.html] low: ["SPAN.mc-card__role \"MC\" 3.48 (fg rgb(255, 255, 255), 10px)","SPAN.mc-card__role \"MC\" 3.48 (fg rgb(255, 255, 255), 10px)"]
+[contrast entry.html] low: []
+[contrast faq.html] low: []
+reveal 1280 about=1/sec-head reveal is-armed is-in | schedule=1/sec-head reveal is-armed is-in | point=1/sec-head reveal is-armed is-in | judges=1/sec-head reveal is-armed is-in | award=1/sec-head reveal is-armed is-in | live=1/sec-head reveal is-armed is-in | archive=1/sec-head reveal is-armed is-in
+jump archive opacity 1
+about after jump back 1
+reveal 390 about=1/sec-head reveal is-armed is-in | schedule=1/sec-head reveal is-armed is-in | point=1/sec-head reveal is-armed is-in | judges=1/sec-head reveal is-armed is-in | award=1/sec-head reveal is-armed is-in | live=1/sec-head reveal is-armed is-in | archive=1/sec-head reveal is-armed is-in
+jump archive opacity 1
+about after jump back 1
+index.html focus right after open: <button class="menu-btn" type="button" aria-controls="sp-men | tab order: M:ABOUT歌魂G,M:SCHEDULE,M:POINT審査の,M:JUDGES審査,M:AWARD賞,M:LIVE結果発表,M:ARCHIVE過,M:FAQよくある質,M:エントリー要項を,M:公式X,OUT:エントリー要項 ,OUT:配信を見る ▶,OUT:SCROLL,OUT:エントリー要項を | sns icon: #i-x bbox=16.179750442504883x14.625
+  menu FAQ link -> http://127.0.0.1:8765/utadama-gp/faq.html
+entry.html focus right after open: <button class="menu-btn" type="button" aria-controls="sp-men | tab order: M:ABOUT歌魂G,M:SCHEDULE,M:POINT審査の,M:JUDGES審査,M:AWARD賞,M:LIVE結果発表,M:ARCHIVE過,M:FAQよくある質,M:エントリー要項を,M:公式X,OUT:トップ,OUT:エントリー期間,OUT:応募方法,OUT:応募条件 | sns icon: index.html#i-x bbox=0x0
+  menu FAQ link -> http://127.0.0.1:8765/utadama-gp/faq.html
+faq.html focus right after open: <button class="menu-btn" type="button" aria-controls="sp-men | tab order: M:ABOUT歌魂G,M:SCHEDULE,M:POINT審査の,M:JUDGES審査,M:AWARD賞,M:LIVE結果発表,M:ARCHIVE過,M:FAQよくある質,M:エントリー要項を,M:公式X,OUT:トップ,OUT:すべて,OUT:エントリー,OUT:審査 | sns icon: index.html#i-x bbox=0x0
+  menu FAQ link -> http://127.0.0.1:8765/utadama-gp/faq.html
+cat-live fresh: [ 'live' ]
+sp hero btns [["エントリー要項",131,40],["エントリー要項 ▶",320,52],["配信を見る ▶",320,52]]
+all .btn heights [52,48]

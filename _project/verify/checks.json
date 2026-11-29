@@ -1,33 +1,326 @@
 [
-  {"id":"B-03a","page":"/utadama-gp/","type":"no-hscroll","desc":"index 横スクロールなし"},
-  {"id":"B-03b","page":"/utadama-gp/entry.html","type":"no-hscroll","desc":"entry 横スクロールなし"},
-  {"id":"B-03c","page":"/utadama-gp/faq.html","type":"no-hscroll","desc":"faq 横スクロールなし"},
-  {"id":"B-15a","page":"/utadama-gp/","type":"no-errors","desc":"index JSエラー・404なし"},
-  {"id":"B-15b","page":"/utadama-gp/entry.html","type":"no-errors","desc":"entry JSエラー・404なし"},
-  {"id":"B-15c","page":"/utadama-gp/faq.html","type":"no-errors","desc":"faq JSエラー・404なし"},
-  {"id":"B-15d","page":"/utadama-gp/","type":"exists","selector":"head meta[property='og:title']","viewports":["pc"],"desc":"OGPあり"},
-  {"id":"B-01a","page":"/utadama-gp/","type":"selector","selector":"header a[href*='entry.html']","viewports":["pc"],"desc":"ヘッダーにエントリーCTA"},
-  {"id":"B-01b","page":"/utadama-gp/","type":"selector","selector":"header button[aria-controls]","viewports":["sp"],"desc":"SPハンバーガーボタン"},
-  {"id":"B-02a","page":"/utadama-gp/","type":"selector","selector":"footer a[href='https://x.com/utaite_damashii']","desc":"フッターに公式X"},
-  {"id":"B-04a","page":"/utadama-gp/","type":"selector","selector":"h1","desc":"h1がある"},
-  {"id":"B-04b","page":"/utadama-gp/","type":"text","text":"歌魂GP","desc":"大会名"},
-  {"id":"B-04c","page":"/utadama-gp/","type":"text","text":"1.10","desc":"配信日"},
-  {"id":"B-05a","page":"/utadama-gp/","type":"text","text":"魂、震わす歌ってみた","desc":"コンセプト（企画書表記）"},
-  {"id":"B-05b","page":"/utadama-gp/","type":"text","text":"208","desc":"第1回実績"},
-  {"id":"B-05c","page":"/utadama-gp/","type":"text","text":"654","desc":"第2回実績"},
-  {"id":"B-05d","page":"/utadama-gp/","type":"text","text":"791","desc":"第2回視聴者数"},
-  {"id":"B-06a","page":"/utadama-gp/","type":"text","text":"12.26","desc":"エントリー開始日"},
-  {"id":"B-06b","page":"/utadama-gp/","type":"text","text":"1.9","desc":"最終審査終了日"},
-  {"id":"B-07a","page":"/utadama-gp/","type":"text","text":"変態性","desc":"審査5本柱"},
-  {"id":"B-07b","page":"/utadama-gp/","type":"text","text":"表現力","desc":"審査5本柱"},
-  {"id":"B-08a","page":"/utadama-gp/","type":"selector","selector":"#judges [data-tbd]","desc":"審査員プレースホルダ"},
-  {"id":"B-09a","page":"/utadama-gp/","type":"text","text":"審査員特別賞","desc":"賞"},
-  {"id":"B-10a","page":"/utadama-gp/","type":"text","text":"miyakan。","desc":"MC"},
-  {"id":"B-10b","page":"/utadama-gp/","type":"selector","selector":"a[href='https://www.youtube.com/@%E6%AD%8C%E9%AD%82GP']","desc":"公式YouTubeリンク"},
-  {"id":"B-11a","page":"/utadama-gp/","type":"selector","selector":"a[href*='GKIW2a4lQu8']","desc":"第1回アーカイブ"},
-  {"id":"B-11b","page":"/utadama-gp/","type":"selector","selector":"a[href*='6M6jJm2YU98']","desc":"第2回アーカイブ"},
-  {"id":"B-12a","page":"/utadama-gp/","type":"selector","selector":"a[href^='https://x.com/intent/']","desc":"X共有ボタン"},
-  {"id":"B-13a","page":"/utadama-gp/entry.html","type":"text","text":"応募方法","desc":"entry 応募方法"},
-  {"id":"B-14a","page":"/utadama-gp/faq.html","type":"selector","selector":"details summary","desc":"FAQ アコーディオン"},
-  {"id":"B-16a","page":"/utadama-gp/","type":"not-text","text":"653","desc":"未確定の653を書かない"}
+ {
+  "id": "B-03a",
+  "page": "/utadama-gp/",
+  "type": "no-hscroll",
+  "desc": "index 横スクロールなし"
+ },
+ {
+  "id": "B-03b",
+  "page": "/utadama-gp/entry.html",
+  "type": "no-hscroll",
+  "desc": "entry 横スクロールなし"
+ },
+ {
+  "id": "B-03c",
+  "page": "/utadama-gp/faq.html",
+  "type": "no-hscroll",
+  "desc": "faq 横スクロールなし"
+ },
+ {
+  "id": "B-15a",
+  "page": "/utadama-gp/",
+  "type": "no-errors",
+  "desc": "index JSエラー・404なし"
+ },
+ {
+  "id": "B-15b",
+  "page": "/utadama-gp/entry.html",
+  "type": "no-errors",
+  "desc": "entry JSエラー・404なし"
+ },
+ {
+  "id": "B-15c",
+  "page": "/utadama-gp/faq.html",
+  "type": "no-errors",
+  "desc": "faq JSエラー・404なし"
+ },
+ {
+  "id": "B-15d",
+  "page": "/utadama-gp/",
+  "type": "exists",
+  "selector": "head meta[property='og:title']",
+  "viewports": [
+   "pc"
+  ],
+  "desc": "OGPあり"
+ },
+ {
+  "id": "B-01a",
+  "page": "/utadama-gp/",
+  "type": "selector",
+  "selector": "header a[href*='entry.html']",
+  "viewports": [
+   "pc"
+  ],
+  "desc": "ヘッダーにエントリーCTA"
+ },
+ {
+  "id": "B-01b",
+  "page": "/utadama-gp/",
+  "type": "selector",
+  "selector": "header button[aria-controls]",
+  "viewports": [
+   "sp"
+  ],
+  "desc": "SPハンバーガーボタン"
+ },
+ {
+  "id": "B-02a",
+  "page": "/utadama-gp/",
+  "type": "selector",
+  "selector": "footer a[href='https://x.com/utaite_damashii']",
+  "desc": "フッターに公式X"
+ },
+ {
+  "id": "B-04a",
+  "page": "/utadama-gp/",
+  "type": "selector",
+  "selector": "h1",
+  "desc": "h1がある"
+ },
+ {
+  "id": "B-04b",
+  "page": "/utadama-gp/",
+  "type": "text",
+  "text": "歌魂GP",
+  "desc": "大会名"
+ },
+ {
+  "id": "B-04c",
+  "page": "/utadama-gp/",
+  "type": "text",
+  "text": "1.10",
+  "desc": "配信日"
+ },
+ {
+  "id": "B-05a",
+  "page": "/utadama-gp/",
+  "type": "text",
+  "text": "魂、震わす歌ってみた",
+  "desc": "コンセプト（企画書表記）"
+ },
+ {
+  "id": "B-05b",
+  "page": "/utadama-gp/",
+  "type": "text",
+  "text": "208",
+  "desc": "第1回実績"
+ },
+ {
+  "id": "B-05c",
+  "page": "/utadama-gp/",
+  "type": "text",
+  "text": "654",
+  "desc": "第2回実績"
+ },
+ {
+  "id": "B-05d",
+  "page": "/utadama-gp/",
+  "type": "text",
+  "text": "791",
+  "desc": "第2回視聴者数"
+ },
+ {
+  "id": "B-06a",
+  "page": "/utadama-gp/",
+  "type": "text",
+  "text": "12.26",
+  "desc": "エントリー開始日"
+ },
+ {
+  "id": "B-06b",
+  "page": "/utadama-gp/",
+  "type": "text",
+  "text": "1.9",
+  "desc": "最終審査終了日"
+ },
+ {
+  "id": "B-07a",
+  "page": "/utadama-gp/",
+  "type": "text",
+  "text": "変態性",
+  "desc": "審査5本柱"
+ },
+ {
+  "id": "B-07b",
+  "page": "/utadama-gp/",
+  "type": "text",
+  "text": "表現力",
+  "desc": "審査5本柱"
+ },
+ {
+  "id": "B-08a",
+  "page": "/utadama-gp/",
+  "type": "selector",
+  "selector": "#judges [data-tbd]",
+  "desc": "審査員プレースホルダ"
+ },
+ {
+  "id": "B-09a",
+  "page": "/utadama-gp/",
+  "type": "text",
+  "text": "審査員特別賞",
+  "desc": "賞"
+ },
+ {
+  "id": "B-10a",
+  "page": "/utadama-gp/",
+  "type": "text",
+  "text": "miyakan。",
+  "desc": "MC"
+ },
+ {
+  "id": "B-10b",
+  "page": "/utadama-gp/",
+  "type": "selector",
+  "selector": "a[href='https://www.youtube.com/@%E6%AD%8C%E9%AD%82GP']",
+  "desc": "公式YouTubeリンク"
+ },
+ {
+  "id": "B-11a",
+  "page": "/utadama-gp/",
+  "type": "selector",
+  "selector": "a[href*='GKIW2a4lQu8']",
+  "desc": "第1回アーカイブ"
+ },
+ {
+  "id": "B-11b",
+  "page": "/utadama-gp/",
+  "type": "selector",
+  "selector": "a[href*='6M6jJm2YU98']",
+  "desc": "第2回アーカイブ"
+ },
+ {
+  "id": "B-12a",
+  "page": "/utadama-gp/",
+  "type": "selector",
+  "selector": "a[href^='https://x.com/intent/']",
+  "desc": "X共有ボタン"
+ },
+ {
+  "id": "B-13a",
+  "page": "/utadama-gp/entry.html",
+  "type": "text",
+  "text": "応募方法",
+  "desc": "entry 応募方法"
+ },
+ {
+  "id": "B-14a",
+  "page": "/utadama-gp/faq.html",
+  "type": "selector",
+  "selector": "details summary",
+  "desc": "FAQ アコーディオン"
+ },
+ {
+  "id": "B-16a",
+  "page": "/utadama-gp/",
+  "type": "not-text",
+  "text": "653",
+  "desc": "未確定の653を書かない"
+ },
+ {
+  "id": "B-01c",
+  "page": "/utadama-gp/entry.html",
+  "type": "exists",
+  "selector": "#sp-menu .sp-menu__sns use[href='#i-x']",
+  "viewports": [
+   "sp"
+  ],
+  "desc": "entry SPメニューのXアイコンがページ内シンボル参照（verify-v1 NG）"
+ },
+ {
+  "id": "B-01d",
+  "page": "/utadama-gp/faq.html",
+  "type": "exists",
+  "selector": "#sp-menu .sp-menu__sns use[href='#i-x']",
+  "viewports": [
+   "sp"
+  ],
+  "desc": "faq SPメニューのXアイコンがページ内シンボル参照（verify-v1 NG）"
+ },
+ {
+  "id": "B-02b",
+  "page": "/utadama-gp/",
+  "type": "selector",
+  "selector": "footer a[href='https://www.youtube.com/@%E6%AD%8C%E9%AD%82GP']",
+  "desc": "フッターに公式YouTube"
+ },
+ {
+  "id": "B-14b",
+  "page": "/utadama-gp/faq.html",
+  "type": "selector",
+  "selector": "[data-faq-filter] button[data-cat='judge']",
+  "desc": "FAQ カテゴリ絞り込みボタン"
+ },
+ {
+  "id": "B-06c",
+  "page": "/utadama-gp/",
+  "type": "text",
+  "text": "2027.1.10",
+  "desc": "配信日（曜日検証済: 日）"
+ },
+ {
+  "id": "F-01",
+  "page": "/utadama-gp/",
+  "type": "not-text",
+  "text": "オーディエンス賞を",
+  "desc": "F-1 第3回の賞名を書かない(暫定)"
+ },
+ {
+  "id": "F-02",
+  "page": "/utadama-gp/",
+  "type": "not-text",
+  "text": "ON AIR",
+  "desc": "F-5"
+ },
+ {
+  "id": "F-03",
+  "page": "/utadama-gp/",
+  "type": "not-text",
+  "text": "全エントリー作品",
+  "desc": "F-6"
+ },
+ {
+  "id": "F-04",
+  "page": "/utadama-gp/",
+  "type": "not-text",
+  "text": "運営発表",
+  "desc": "F-7"
+ },
+ {
+  "id": "F-05",
+  "page": "/utadama-gp/entry.html",
+  "type": "not-text",
+  "text": "募集開始日",
+  "desc": "F-3"
+ },
+ {
+  "id": "F-06",
+  "page": "/utadama-gp/faq.html",
+  "type": "not-text",
+  "text": "募集開始時に発表",
+  "desc": "F-4"
+ },
+ {
+  "id": "F-07",
+  "page": "/utadama-gp/",
+  "type": "not-text",
+  "text": "審査員の発表とあわせて",
+  "desc": "F-4"
+ },
+ {
+  "id": "F-08",
+  "page": "/utadama-gp/",
+  "type": "not-text",
+  "text": "21:00–22:30",
+  "desc": "D-010"
+ },
+ {
+  "id": "F-09",
+  "page": "/utadama-gp/",
+  "type": "not-text",
+  "text": "21:00 – 22:30",
+  "desc": "D-010"
+ }
 ]
